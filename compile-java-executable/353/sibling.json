@@ -1,0 +1,727 @@
+{
+    "elements": [
+        {
+            "testcase_element": "ele_alert",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "android:id/parentPanel",
+                    "d_x": "30",
+                    "d_h": "724",
+                    "suggest_name": "parentPanelLinearLayout1796280037569",
+                    "d_w": "1020",
+                    "d_y": "1424"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.LinearLayout[contains(@resource-id,'parentPanel')])[1]",
+                    "d_x": "30",
+                    "d_h": "724",
+                    "suggest_name": "parentPanelLinearLayout1796280037569",
+                    "d_w": "1020",
+                    "d_y": "1424"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.LinearLayout",
+                    "d_x": "30",
+                    "d_h": "724",
+                    "suggest_name": "parentPanelLinearLayout1796280037569",
+                    "d_w": "1020",
+                    "d_y": "1424"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5976.png"
+        },
+        {
+            "testcase_element": "ele_Homescreen",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/main.swipe_refresh",
+                    "d_x": "0",
+                    "d_h": "2196",
+                    "suggest_name": "mainswiperefreshViewGroup1796280166659",
+                    "d_w": "1080",
+                    "d_y": "0"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.view.ViewGroup[contains(@resource-id,'main.swipe_refresh')])[1]",
+                    "d_x": "0",
+                    "d_h": "2196",
+                    "suggest_name": "mainswiperefreshViewGroup1796280166659",
+                    "d_w": "1080",
+                    "d_y": "0"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup",
+                    "d_x": "0",
+                    "d_h": "2196",
+                    "suggest_name": "mainswiperefreshViewGroup1796280166659",
+                    "d_w": "1080",
+                    "d_y": "0"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5977.png"
+        },
+        {
+            "testcase_element": "ele_SearchCity",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/main_menu_search_city",
+                    "d_x": "792",
+                    "d_h": "144",
+                    "suggest_name": "mainmenusearchcityTextView1796280607462",
+                    "d_w": "144",
+                    "d_y": "93"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.TextView[contains(@resource-id,'main_menu_search_city')])[1]",
+                    "d_x": "792",
+                    "d_h": "144",
+                    "suggest_name": "mainmenusearchcityTextView1796280607462",
+                    "d_w": "144",
+                    "d_y": "93"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.TextView[@content-desc='Search City'])[1]",
+                    "d_x": "792",
+                    "d_h": "144",
+                    "suggest_name": "mainmenusearchcityTextView1796280607462",
+                    "d_w": "144",
+                    "d_y": "93"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.support.v7.widget.ar/android.widget.TextView[2]",
+                    "d_x": "792",
+                    "d_h": "144",
+                    "suggest_name": "mainmenusearchcityTextView1796280607462",
+                    "d_w": "144",
+                    "d_y": "93"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5978.png"
+        },
+        {
+            "testcase_element": "ele_typein",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/search_src_text",
+                    "d_x": "240",
+                    "d_h": "108",
+                    "suggest_name": "SearchlocationAutoCompleteTextView1796280686008",
+                    "d_w": "696",
+                    "d_y": "111"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.AutoCompleteTextView[contains(@resource-id,'search_src_text')])[1]",
+                    "d_x": "240",
+                    "d_h": "108",
+                    "suggest_name": "SearchlocationAutoCompleteTextView1796280686008",
+                    "d_w": "696",
+                    "d_y": "111"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.AutoCompleteTextView[@text='Search location'])[1]",
+                    "d_x": "240",
+                    "d_h": "108",
+                    "suggest_name": "SearchlocationAutoCompleteTextView1796280686008",
+                    "d_w": "696",
+                    "d_y": "111"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.LinearLayout/android.view.ViewGroup/android.support.v7.widget.ar/android.widget.LinearLayout/android.widget.LinearLayout/android.widget.LinearLayout/android.widget.AutoCompleteTextView",
+                    "d_x": "240",
+                    "d_h": "108",
+                    "suggest_name": "SearchlocationAutoCompleteTextView1796280686008",
+                    "d_w": "696",
+                    "d_y": "111"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.AutoCompleteTextView[@hint='Search location'])[1]",
+                    "d_x": "240",
+                    "d_h": "108",
+                    "suggest_name": "SearchlocationAutoCompleteTextView1796280686008",
+                    "d_w": "696",
+                    "d_y": "111"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5979.png"
+        },
+        {
+            "testcase_element": "ele_Ahmedabad",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/city_name",
+                    "d_x": "24",
+                    "d_h": "65",
+                    "suggest_name": "AhmedabadTextView1796280822575",
+                    "d_w": "1032",
+                    "d_y": "273"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.TextView[contains(@resource-id,'city_name')])[1]",
+                    "d_x": "24",
+                    "d_h": "65",
+                    "suggest_name": "AhmedabadTextView1796280822575",
+                    "d_w": "1032",
+                    "d_y": "273"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.TextView[@text='Ahmedabad'])[1]",
+                    "d_x": "24",
+                    "d_h": "65",
+                    "suggest_name": "AhmedabadTextView1796280822575",
+                    "d_w": "1032",
+                    "d_y": "273"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.support.v7.widget.RecyclerView/android.widget.LinearLayout/android.widget.TextView",
+                    "d_x": "24",
+                    "d_h": "65",
+                    "suggest_name": "AhmedabadTextView1796280822575",
+                    "d_w": "1032",
+                    "d_y": "273"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5980.png"
+        },
+        {
+            "testcase_element": "ele_AhmedabadIN",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//android.widget.TextView[@text='Ahmedabad, IN'])[1]",
+                    "locator_id": "1",
+                    "d_h": 81,
+                    "d_w": 408,
+                    "d_x": 216,
+                    "d_y": 124,
+                    "suggest_name": "AhmedabadINTextView1796280879749"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.TextView",
+                    "d_x": "216",
+                    "d_h": "81",
+                    "suggest_name": "AhmedabadINTextView1796280879749",
+                    "d_w": "408",
+                    "d_y": "124"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5981.png"
+        },
+        {
+            "testcase_element": "ele_drawer",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//android.widget.ImageButton[@content-desc='Open navigation drawer'])[1]",
+                    "locator_id": "1",
+                    "d_h": 168,
+                    "d_w": 168,
+                    "d_x": 0,
+                    "d_y": 81,
+                    "suggest_name": "OpennavigationdrawerImageButton1796280989421"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ImageButton",
+                    "d_x": "0",
+                    "d_h": "168",
+                    "suggest_name": "OpennavigationdrawerImageButton1796280989421",
+                    "d_w": "168",
+                    "d_y": "81"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5982.png"
+        },
+        {
+            "testcase_element": "ele_header",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/nav_header.background_image",
+                    "d_x": "0",
+                    "d_h": "480",
+                    "suggest_name": "navheaderbackgroundimageImageView1796281070324",
+                    "d_w": "840",
+                    "d_y": "0"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.ImageView[contains(@resource-id,'nav_header.background_image')])[1]",
+                    "d_x": "0",
+                    "d_h": "480",
+                    "suggest_name": "navheaderbackgroundimageImageView1796281070324",
+                    "d_w": "840",
+                    "d_y": "0"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.widget.FrameLayout/android.support.v7.widget.RecyclerView/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.ImageView",
+                    "d_x": "0",
+                    "d_h": "480",
+                    "suggest_name": "navheaderbackgroundimageImageView1796281070324",
+                    "d_w": "840",
+                    "d_y": "0"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5983.png"
+        },
+        {
+            "testcase_element": "ele_GraphsCheckedTextView1796281111256",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//android.widget.CheckedTextView[contains(@resource-id,'design_menu_item_text')])[2]",
+                    "locator_id": "3",
+                    "d_h": 144,
+                    "d_w": 744,
+                    "d_x": 48,
+                    "d_y": 648,
+                    "suggest_name": "GraphsCheckedTextView1796281111256"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "GraphsCheckedTextView1796281111256",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "value": [
+                        "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.widget.FrameLayout/android.support.v7.widget.RecyclerView/android.support.v7.widget.ar[2]/android.widget.CheckedTextView"
+                    ],
+                    "img": "",
+                    "d_h": "144",
+                    "d_w": "744",
+                    "d_x": "48",
+                    "d_y": "648",
+                    "element_area": 888,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.widget.FrameLayout/android.support.v7.widget.RecyclerView/android.support.v7.widget.ar[2]/android.widget.CheckedTextView",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5984.png"
+        },
+        {
+            "testcase_element": "ele_Rainmm",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/graphs.rain_label",
+                    "d_x": "48",
+                    "d_h": "73",
+                    "suggest_name": "RainmmTextView1796281167394",
+                    "d_w": "984",
+                    "d_y": "1955"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.TextView[contains(@resource-id,'graphs.rain_label')])[1]",
+                    "d_x": "48",
+                    "d_h": "73",
+                    "suggest_name": "RainmmTextView1796281167394",
+                    "d_w": "984",
+                    "d_y": "1955"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.TextView[@text='Rain, mm'])[1]",
+                    "d_x": "48",
+                    "d_h": "73",
+                    "suggest_name": "RainmmTextView1796281167394",
+                    "d_w": "984",
+                    "d_y": "1955"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout/android.widget.FrameLayout[3]/android.widget.LinearLayout/android.widget.TextView",
+                    "d_x": "48",
+                    "d_h": "73",
+                    "suggest_name": "RainmmTextView1796281167394",
+                    "d_w": "984",
+                    "d_y": "1955"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5985.png"
+        },
+        {
+            "testcase_element": "ele_Snowmm",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/graphs.snow_label",
+                    "d_x": "48",
+                    "d_h": "73",
+                    "suggest_name": "SnowmmTextView1796281264534",
+                    "d_w": "984",
+                    "d_y": "1415"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.TextView[contains(@resource-id,'graphs.snow_label')])[1]",
+                    "d_x": "48",
+                    "d_h": "73",
+                    "suggest_name": "SnowmmTextView1796281264534",
+                    "d_w": "984",
+                    "d_y": "1415"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.TextView[@text='Snow, mm'])[1]",
+                    "d_x": "48",
+                    "d_h": "73",
+                    "suggest_name": "SnowmmTextView1796281264534",
+                    "d_w": "984",
+                    "d_y": "1415"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout/android.widget.FrameLayout[3]/android.widget.LinearLayout/android.widget.TextView",
+                    "d_x": "48",
+                    "d_h": "73",
+                    "suggest_name": "SnowmmTextView1796281264534",
+                    "d_w": "984",
+                    "d_y": "1415"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5986.png"
+        },
+        {
+            "testcase_element": "ele_CurrentWeatherCheckedTextView1796282062953",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/design_menu_item_text",
+                    "d_x": "48",
+                    "d_h": "144",
+                    "suggest_name": "CurrentWeatherCheckedTextView1796282062953",
+                    "d_w": "744",
+                    "d_y": "504"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.CheckedTextView[contains(@resource-id,'design_menu_item_text')])[1]",
+                    "d_x": "48",
+                    "d_h": "144",
+                    "suggest_name": "CurrentWeatherCheckedTextView1796282062953",
+                    "d_w": "744",
+                    "d_y": "504"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.CheckedTextView[@text='Current Weather'])[1]",
+                    "d_x": "48",
+                    "d_h": "144",
+                    "suggest_name": "CurrentWeatherCheckedTextView1796282062953",
+                    "d_w": "744",
+                    "d_y": "504"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.widget.FrameLayout/android.support.v7.widget.RecyclerView/android.support.v7.widget.ar/android.widget.CheckedTextView",
+                    "d_x": "48",
+                    "d_h": "144",
+                    "suggest_name": "CurrentWeatherCheckedTextView1796282062953",
+                    "d_w": "744",
+                    "d_y": "504"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5987.png"
+        },
+        {
+            "testcase_element": "ele_Landscape",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/main.swipe_refresh",
+                    "d_x": "144",
+                    "d_h": "1080",
+                    "suggest_name": "mainswiperefreshViewGroup1796287730476",
+                    "d_w": "2115",
+                    "d_y": "0"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.view.ViewGroup[contains(@resource-id,'main.swipe_refresh')])[1]",
+                    "d_x": "144",
+                    "d_h": "1080",
+                    "suggest_name": "mainswiperefreshViewGroup1796287730476",
+                    "d_w": "2115",
+                    "d_y": "0"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup",
+                    "d_x": "144",
+                    "d_h": "1080",
+                    "suggest_name": "mainswiperefreshViewGroup1796287730476",
+                    "d_w": "2115",
+                    "d_y": "0"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": ""
+        },
+        {
+            "testcase_element": "ele_protrait",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/main.swipe_refresh",
+                    "d_x": "0",
+                    "d_h": "2196",
+                    "suggest_name": "mainswiperefreshViewGroup1796287787144",
+                    "d_w": "1080",
+                    "d_y": "0"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.view.ViewGroup[contains(@resource-id,'main.swipe_refresh')])[1]",
+                    "d_x": "0",
+                    "d_h": "2196",
+                    "suggest_name": "mainswiperefreshViewGroup1796287787144",
+                    "d_w": "1080",
+                    "d_y": "0"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup",
+                    "d_x": "0",
+                    "d_h": "2196",
+                    "suggest_name": "mainswiperefreshViewGroup1796287787144",
+                    "d_w": "1080",
+                    "d_y": "0"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5989.png"
+        },
+        {
+            "testcase_element": "ele_Landscape1",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/main.swipe_refresh",
+                    "d_x": "144",
+                    "d_h": "1080",
+                    "suggest_name": "mainswiperefreshViewGroup1796288097554",
+                    "d_w": "2115",
+                    "d_y": "0"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.view.ViewGroup[contains(@resource-id,'main.swipe_refresh')])[1]",
+                    "d_x": "144",
+                    "d_h": "1080",
+                    "suggest_name": "mainswiperefreshViewGroup1796288097554",
+                    "d_w": "2115",
+                    "d_y": "0"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup",
+                    "d_x": "144",
+                    "d_h": "1080",
+                    "suggest_name": "mainswiperefreshViewGroup1796288097554",
+                    "d_w": "2115",
+                    "d_y": "0"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": ""
+        },
+        {
+            "testcase_element": "ele_temprature",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/main.temperature",
+                    "d_x": "463",
+                    "d_h": "320",
+                    "suggest_name": "TextView1796289278859",
+                    "d_w": "569",
+                    "d_y": "249"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.TextView[contains(@resource-id,'main.temperature')])[1]",
+                    "d_x": "463",
+                    "d_h": "320",
+                    "suggest_name": "TextView1796289278859",
+                    "d_w": "569",
+                    "d_y": "249"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.TextView[@text='33'])[1]",
+                    "d_x": "463",
+                    "d_h": "320",
+                    "suggest_name": "TextView1796289278859",
+                    "d_w": "569",
+                    "d_y": "249"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup[2]/android.widget.LinearLayout/android.widget.TextView[2]",
+                    "d_x": "463",
+                    "d_h": "320",
+                    "suggest_name": "TextView1796289278859",
+                    "d_w": "569",
+                    "d_y": "249"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5991.png"
+        },
+        {
+            "testcase_element": "ele_cloudbehaviour",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "id",
+                    "locator_type": 0,
+                    "locators_val": "org.asdtm.goodweather:id/main.weather_icon",
+                    "d_x": "48",
+                    "d_h": "320",
+                    "suggest_name": "TextView1796289311809",
+                    "d_w": "415",
+                    "d_y": "249"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 1,
+                    "locators_val": "(//android.widget.TextView[contains(@resource-id,'main.weather_icon')])[1]",
+                    "d_x": "48",
+                    "d_h": "320",
+                    "suggest_name": "TextView1796289311809",
+                    "d_w": "415",
+                    "d_y": "249"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup[2]/android.widget.LinearLayout/android.widget.TextView",
+                    "d_x": "48",
+                    "d_h": "320",
+                    "suggest_name": "TextView1796289311809",
+                    "d_w": "415",
+                    "d_y": "249"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "image_url": "http://10.0.116.5/s/ele-imgs/353/5992.png"
+        }
+    ]
+}

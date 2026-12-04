@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<locators>
+  <locator name="ele_alert">
+    <element type="id">android:id/parentPanel</element>
+    <element type="xpath">(//android.widget.LinearLayout[contains(@resource-id,'parentPanel')])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.LinearLayout</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5976.png</element>
+  </locator>
+  <locator name="ele_Homescreen">
+    <element type="id">org.asdtm.goodweather:id/main.swipe_refresh</element>
+    <element type="xpath">(//android.view.ViewGroup[contains(@resource-id,'main.swipe_refresh')])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5977.png</element>
+  </locator>
+  <locator name="ele_SearchCity">
+    <element type="id">org.asdtm.goodweather:id/main_menu_search_city</element>
+    <element type="xpath">(//android.widget.TextView[contains(@resource-id,'main_menu_search_city')])[1]</element>
+    <element type="xpath">(//android.widget.TextView[@content-desc='Search City'])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.support.v7.widget.ar/android.widget.TextView[2]</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5978.png</element>
+  </locator>
+  <locator name="ele_typein">
+    <element type="id">org.asdtm.goodweather:id/search_src_text</element>
+    <element type="xpath">(//android.widget.AutoCompleteTextView[contains(@resource-id,'search_src_text')])[1]</element>
+    <element type="xpath">(//android.widget.AutoCompleteTextView[@text='Search location'])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.LinearLayout/android.view.ViewGroup/android.support.v7.widget.ar/android.widget.LinearLayout/android.widget.LinearLayout/android.widget.LinearLayout/android.widget.AutoCompleteTextView</element>
+    <element type="xpath">(//android.widget.AutoCompleteTextView[@hint='Search location'])[1]</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5979.png</element>
+  </locator>
+  <locator name="ele_Ahmedabad">
+    <element type="id">org.asdtm.goodweather:id/city_name</element>
+    <element type="xpath">(//android.widget.TextView[contains(@resource-id,'city_name')])[1]</element>
+    <element type="xpath">(//android.widget.TextView[@text='Ahmedabad'])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.support.v7.widget.RecyclerView/android.widget.LinearLayout/android.widget.TextView</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5980.png</element>
+  </locator>
+  <locator name="ele_AhmedabadIN">
+    <element type="xpath">(//android.widget.TextView[@text='Ahmedabad, IN'])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.TextView</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5981.png</element>
+  </locator>
+  <locator name="ele_drawer">
+    <element type="xpath">(//android.widget.ImageButton[@content-desc='Open navigation drawer'])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ImageButton</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5982.png</element>
+  </locator>
+  <locator name="ele_header">
+    <element type="id">org.asdtm.goodweather:id/nav_header.background_image</element>
+    <element type="xpath">(//android.widget.ImageView[contains(@resource-id,'nav_header.background_image')])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.widget.FrameLayout/android.support.v7.widget.RecyclerView/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.ImageView</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5983.png</element>
+  </locator>
+  <locator name="ele_GraphsCheckedTextView1796281111256">
+    <element type="xpath">(//android.widget.CheckedTextView[contains(@resource-id,'design_menu_item_text')])[2]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.widget.FrameLayout/android.support.v7.widget.RecyclerView/android.support.v7.widget.ar[2]/android.widget.CheckedTextView</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.widget.FrameLayout/android.support.v7.widget.RecyclerView/android.support.v7.widget.ar[2]/android.widget.CheckedTextView</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5984.png</element>
+  </locator>
+  <locator name="ele_Rainmm">
+    <element type="id">org.asdtm.goodweather:id/graphs.rain_label</element>
+    <element type="xpath">(//android.widget.TextView[contains(@resource-id,'graphs.rain_label')])[1]</element>
+    <element type="xpath">(//android.widget.TextView[@text='Rain, mm'])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout/android.widget.FrameLayout[3]/android.widget.LinearLayout/android.widget.TextView</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5985.png</element>
+  </locator>
+  <locator name="ele_Snowmm">
+    <element type="id">org.asdtm.goodweather:id/graphs.snow_label</element>
+    <element type="xpath">(//android.widget.TextView[contains(@resource-id,'graphs.snow_label')])[1]</element>
+    <element type="xpath">(//android.widget.TextView[@text='Snow, mm'])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout/android.widget.FrameLayout[3]/android.widget.LinearLayout/android.widget.TextView</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5986.png</element>
+  </locator>
+  <locator name="ele_CurrentWeatherCheckedTextView1796282062953">
+    <element type="id">org.asdtm.goodweather:id/design_menu_item_text</element>
+    <element type="xpath">(//android.widget.CheckedTextView[contains(@resource-id,'design_menu_item_text')])[1]</element>
+    <element type="xpath">(//android.widget.CheckedTextView[@text='Current Weather'])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.widget.FrameLayout/android.support.v7.widget.RecyclerView/android.support.v7.widget.ar/android.widget.CheckedTextView</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5987.png</element>
+  </locator>
+  <locator name="ele_Landscape">
+    <element type="id">org.asdtm.goodweather:id/main.swipe_refresh</element>
+    <element type="xpath">(//android.view.ViewGroup[contains(@resource-id,'main.swipe_refresh')])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup</element>
+  </locator>
+  <locator name="ele_protrait">
+    <element type="id">org.asdtm.goodweather:id/main.swipe_refresh</element>
+    <element type="xpath">(//android.view.ViewGroup[contains(@resource-id,'main.swipe_refresh')])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5989.png</element>
+  </locator>
+  <locator name="ele_Landscape1">
+    <element type="id">org.asdtm.goodweather:id/main.swipe_refresh</element>
+    <element type="xpath">(//android.view.ViewGroup[contains(@resource-id,'main.swipe_refresh')])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup</element>
+  </locator>
+  <locator name="ele_temprature">
+    <element type="id">org.asdtm.goodweather:id/main.temperature</element>
+    <element type="xpath">(//android.widget.TextView[contains(@resource-id,'main.temperature')])[1]</element>
+    <element type="xpath">(//android.widget.TextView[@text='33'])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup[2]/android.widget.LinearLayout/android.widget.TextView[2]</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5991.png</element>
+  </locator>
+  <locator name="ele_cloudbehaviour">
+    <element type="id">org.asdtm.goodweather:id/main.weather_icon</element>
+    <element type="xpath">(//android.widget.TextView[contains(@resource-id,'main.weather_icon')])[1]</element>
+    <element type="xpath">//android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.support.v4.widget.DrawerLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup[2]/android.widget.LinearLayout/android.widget.TextView</element>
+    <element type="image">http://10.0.116.5/s/ele-imgs/353/5992.png</element>
+  </locator>
+</locators>
