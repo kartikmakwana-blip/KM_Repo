@@ -32,5 +32,7 @@ class func1 {
 				tg.wait("ele_SignInButton", ComparisonType.IS_VISIBLE);
 				tg.tapByImage("ele_SignInButton", 0.65);
 				tg.wait("ele_LoginEmailLable", ComparisonType.IS_VISIBLE);
+		tg.wait(2);
+		tg.wait("ele_WebviewTextView1796378459811", ComparisonType.IS_VISIBLE);
 	}
 }
