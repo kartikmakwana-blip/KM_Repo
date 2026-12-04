@@ -22,11 +22,13 @@ public class netwassert {
 	public void netwassert() {
 		tg.openDevice();
 		tg.alertButton("OK");
-				tg.wait(1);
+		tg.wait(1);
 		tg.alertButton("Allow");
-				tg.wait("ele_mainmenurefreshTextView1796364665173", ComparisonType.IS_VISIBLE);
-				tg.click("ele_mainmenurefreshTextView1796364665173", 1);
-				tg.swipe(Direction.DOWN);
+		tg.wait("ele_mainmenurefreshTextView1796364665173", ComparisonType.IS_VISIBLE);
+		tg.click("ele_mainmenurefreshTextView1796364665173", 1);
+		tg.swipe(Direction.DOWN);
+		tg_Double var_dbl = 51.5;
+		tg.networkAssert("CallAPI", var_dbl);
 		tg.close();
 	}
 }

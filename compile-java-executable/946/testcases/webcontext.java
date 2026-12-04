@@ -21,12 +21,13 @@ public class webcontext {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void webcontext() {
 		tg.openDevice();
-				tg.wait("ele_WebviewTextView1796367528311", ComparisonType.IS_VISIBLE);
-				tg.click("ele_WebviewTextView1796367528311", 1);
-				tg.wait(1);
-				tg.wait("ele_GetStarted", ComparisonType.IS_VISIBLE);
-				tg.click("ele_GetStarted", 1);
-				tg.wait(2);
+		tg.wait("ele_WebviewTextView1796367528311", ComparisonType.IS_VISIBLE);
+		tg.click("ele_WebviewTextView1796367528311", 1);
+		tg.wait(1);
+		tg.wait("ele_GetStarted", ComparisonType.IS_VISIBLE);
+		tg.click("ele_GetStarted", 1);
+		tg.wait(2);
+		tg.wait("ele_WebviewTextView1796378459811", ComparisonType.IS_VISIBLE);
 		tg.close();
 	}
 }
