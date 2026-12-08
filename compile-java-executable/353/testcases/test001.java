@@ -21,8 +21,9 @@ public class test001 {
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
 	public void test001() {
 		tg.openDevice();
-				tg.check.isVisible("ele_temprature");
-				tg.check.isVisible("ele_cloudbehaviour");
+		tg.check.isVisible("ele_temprature");
+		tg.check.isVisible("ele_cloudbehaviour");
+		tg.check.isVisible("ele_Homescreen");
 		tg.close();
 	}
 }

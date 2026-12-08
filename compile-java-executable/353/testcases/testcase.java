@@ -26,6 +26,7 @@ public class testcase {
 		tg.setOrientation("PORTRAIT");
 		tg.check.isVisible("ele_protrait");
 		tg.networkAssert("apicall1");
+		tg.check.isVisible("ele_cloudbehaviour");
 		tg.close();
 	}
 }

@@ -33,10 +33,10 @@ public class app {
 		tg.check.isVisible("ele_Homescreen");
 		tg.printLogs("Dissmiss alert");
 		tg.testFunction("LaunchWeatherApp", new Object[]{});
-		START_CUSTOM_SCRIPT;
-		System.out.println("Welcome to Good Weather App");
-		END_CUSTOM_SCRIPT;
-		tg.printLogs("custom expression run");
+		// [DISABLED] START_CUSTOM_SCRIPT;
+		// [DISABLED] System.out.println("Welcome to Good Weather App");
+		// [DISABLED] END_CUSTOM_SCRIPT;
+		// [DISABLED] tg.printLogs("custom expression run");
 		// [DISABLED] tg.testFunction("SearchWeatherCity", new Object[]{});
 		// [DISABLED] tg.wait(2);
 		// [DISABLED] tg.tapByImage("https://production.testgrid.io/drive/file/55?user_token=5xkamnnzbiva1nrl2qd04mhz8ckwd09d", 0.65);
