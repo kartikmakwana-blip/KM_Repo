@@ -1,0 +1,78 @@
+{
+    "elements": [
+        {
+            "testcase_element": "ele_TabBarItemTitleTextField1798009718332",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeTextField[@name='TabBarItemTitle'])[1]",
+                    "locator_id": "3",
+                    "d_h": 21,
+                    "d_w": 133,
+                    "d_x": 136,
+                    "d_y": 806,
+                    "suggest_name": "TabBarItemTitleTextField1798009718332"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "TabBarItemTitleTextField1798009718332",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "img": "",
+                    "d_h": "21",
+                    "d_w": "133",
+                    "d_x": "136",
+                    "d_y": "806",
+                    "element_area": 154,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther[3]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.4.21/s/ele-imgs/17/68.png"
+        },
+        {
+            "testcase_element": "ele_TextView1798009903759",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextView",
+                    "locator_id": "3",
+                    "d_h": 48,
+                    "d_w": 368,
+                    "d_x": 8,
+                    "d_y": 580,
+                    "suggest_name": "TextView1798009903759"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.4.21/s/ele-imgs/17/69.png"
+        },
+        {
+            "testcase_element": "ele_TextView1798009916802",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextView",
+                    "locator_id": "3",
+                    "d_h": 48,
+                    "d_w": 368,
+                    "d_x": 8,
+                    "d_y": 580,
+                    "suggest_name": "TextView1798009916802"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.4.21/s/ele-imgs/17/70.png"
+        }
+    ]
+}

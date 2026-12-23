@@ -1,0 +1,190 @@
+{
+    "elements": [
+        {
+            "testcase_element": "ele_fieldfullNameTextField1798006617569",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeTextField[@name='field.fullName'])[1]",
+                    "locator_id": "3",
+                    "d_h": 23,
+                    "d_w": 334,
+                    "d_x": 40,
+                    "d_y": 209,
+                    "suggest_name": "fieldfullNameTextField1798006617569"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "fieldfullNameTextField1798006617569",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "img": "",
+                    "d_h": "23",
+                    "d_w": "334",
+                    "d_x": "40",
+                    "d_y": "209",
+                    "element_area": 357,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[2]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.4.21/s/ele-imgs/15/60.png"
+        },
+        {
+            "testcase_element": "ele_fieldlastNameTextField1798006634925",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeTextField[@name='field.lastName'])[1]",
+                    "locator_id": "3",
+                    "d_h": 23,
+                    "d_w": 334,
+                    "d_x": 40,
+                    "d_y": 313,
+                    "suggest_name": "fieldlastNameTextField1798006634925"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "fieldlastNameTextField1798006634925",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "img": "",
+                    "d_h": "23",
+                    "d_w": "334",
+                    "d_x": "40",
+                    "d_y": "313",
+                    "element_area": 357,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[4]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeTextField",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.4.21/s/ele-imgs/15/61.png"
+        },
+        {
+            "testcase_element": "ele_sectionclearButton1798006688767",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeButton[@name='section.clear'])[1]",
+                    "locator_id": "3",
+                    "d_h": 21,
+                    "d_w": 40,
+                    "d_x": 334,
+                    "d_y": 164,
+                    "suggest_name": "sectionclearButton1798006688767"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "sectionclearButton1798006688767",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "img": "",
+                    "d_h": "21",
+                    "d_w": "40",
+                    "d_x": "334",
+                    "d_y": "164",
+                    "element_area": 61,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.4.21/s/ele-imgs/15/62.png"
+        },
+        {
+            "testcase_element": "ele_buttontogglePasswordButton",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeButton[@name='button.togglePassword'])[1]",
+                    "locator_id": "3",
+                    "d_h": 18,
+                    "d_w": 26,
+                    "d_x": 348,
+                    "d_y": 530,
+                    "suggest_name": "buttontogglePasswordButton1798006848520"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "(//XCUIElementTypeButton[@label='Show'])[1]",
+                    "d_x": "348",
+                    "d_h": "18",
+                    "suggest_name": "buttontogglePasswordButton1798006848520",
+                    "d_w": "26",
+                    "d_y": "530"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell[8]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton",
+                    "d_x": "348",
+                    "d_h": "18",
+                    "suggest_name": "buttontogglePasswordButton1798006848520",
+                    "d_w": "26",
+                    "d_y": "530"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "(//XCUIElementTypeButton[@index='1'])[2]",
+                    "d_x": "348",
+                    "d_h": "18",
+                    "suggest_name": "buttontogglePasswordButton1798006848520",
+                    "d_w": "26",
+                    "d_y": "530"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.4.21/s/ele-imgs/15/63.png"
+        },
+        {
+            "testcase_element": "ele_DoneButton1798007424946",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeButton[@name='Done'])[1]",
+                    "locator_id": "3",
+                    "d_h": 56,
+                    "d_w": 102,
+                    "d_x": 310,
+                    "d_y": 768,
+                    "suggest_name": "DoneButton1798007424946"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "DoneButton1798007424946",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "img": "",
+                    "d_h": "56",
+                    "d_w": "102",
+                    "d_x": "310",
+                    "d_y": "768",
+                    "element_area": 158,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow[3]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeKeyboard/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton[2]",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "http://192.168.4.21/s/ele-imgs/15/64.png"
+        }
+    ]
+}
