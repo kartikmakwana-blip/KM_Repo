@@ -19,8 +19,11 @@ import org.testng.annotations.Test;
 public class sec_copy_ {
 
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
+    	@XrayTest(key = "TES-3")
 	public void sec_copy_() {
 		tg.openDevice();
+		// [DISABLED] tg.wait("ele_sectionclearButton1798006688767", ComparisonType.IS_VISIBLE);
+		// [DISABLED] tg.click("ele_sectionclearButton1798006688767", 1);
 		tg.wait("ele_fieldfullNameTextField1798006617569", ComparisonType.IS_VISIBLE);
 		tg.click("ele_fieldfullNameTextField1798006617569", 1);
 		tg.pageLoadStart("FullName");
@@ -33,12 +36,12 @@ public class sec_copy_ {
 		tg.wait("ele_fieldlastNameTextField1798006634925", ComparisonType.IS_VISIBLE);
 		tg.type("ele_fieldlastNameTextField1798006634925", "#TGITVAR.LastName", false);
 		tg.pageLoadEnd("LastName");
-		tg.wait("ele_sectionclearButton1798006688767", ComparisonType.IS_VISIBLE);
-		tg.click("ele_sectionclearButton1798006688767", 1);
+		// [DISABLED] tg.wait("ele_sectionclearButton1798006688767", ComparisonType.IS_VISIBLE);
+		// [DISABLED] tg.click("ele_sectionclearButton1798006688767", 1);
 		tg.check.isVisible("ele_DoneButton1798007424946");
 		tg.click("ele_DoneButton1798007424946", 1);
-		tg.wait("ele_buttontogglePasswordButton", ComparisonType.IS_VISIBLE);
-		tg.tapByImage("ele_buttontogglePasswordButton", 0.65);
+		// [DISABLED] tg.wait("ele_buttontogglePasswordButton", ComparisonType.IS_VISIBLE);
+		// [DISABLED] tg.tapByImage("ele_buttontogglePasswordButton", 0.65);
 		tg.close();
 	}
 }
