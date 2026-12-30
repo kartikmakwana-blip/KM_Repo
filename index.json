@@ -1532,7 +1532,14 @@
             ]
         }
     ],
-    "abo_version_capabilities": [],
+    "abo_version_capabilities": [
+        {
+            "capabilities_id": "3",
+            "version_id": "102",
+            "capabilities_keyname": "AAA",
+            "capabilities_keyvalue": "AAA"
+        }
+    ],
     "abo_import_statement": [],
     "abo_maven_dependency": [],
     "abo_external_jar": [],
