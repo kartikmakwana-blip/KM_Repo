@@ -1543,47 +1543,7 @@
     "abo_import_statement": [],
     "abo_maven_dependency": [],
     "abo_external_jar": [],
-    "abo_global_variable": [
-        {
-            "variable_id": "37",
-            "user_id": "15",
-            "app_id": "33",
-            "version_id": "102",
-            "variable_type": "int",
-            "variable_name": "Gint",
-            "variable_value": "111",
-            "gv_category": "global",
-            "is_device": "0",
-            "created": "2026-12-30 06:06:17",
-            "updated": "2026-12-30 06:06:17"
-        },
-        {
-            "variable_id": "38",
-            "user_id": "15",
-            "app_id": "33",
-            "version_id": "102",
-            "variable_type": "String",
-            "variable_name": "GBstr",
-            "variable_value": "SSS",
-            "gv_category": "global",
-            "is_device": "0",
-            "created": "2026-12-30 06:06:17",
-            "updated": "2026-12-30 06:06:17"
-        },
-        {
-            "variable_id": "39",
-            "user_id": "15",
-            "app_id": "33",
-            "version_id": "102",
-            "variable_type": "String",
-            "variable_name": "rstr",
-            "variable_value": "ABCDE",
-            "gv_category": "runtime",
-            "is_device": "0",
-            "created": "2026-12-30 06:06:17",
-            "updated": "2026-12-30 06:06:17"
-        }
-    ],
+    "abo_global_variable": [],
     "ab_scheduler": [],
     "domain": "cotester.testgrid.io"
 }
