@@ -748,6 +748,90 @@
             "iframe_and_shadow_root_data": [],
             "element_type": "xpath",
             "image_url": "https://cotester.testgrid.io/s/ele-imgs/129/501.png"
+        },
+        {
+            "testcase_element": "ele_FormNavigationBar1798785866496",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeNavigationBar[@name='Form'])[1]",
+                    "locator_id": "3",
+                    "d_h": 106,
+                    "d_w": 375,
+                    "d_x": 0,
+                    "d_y": 50,
+                    "suggest_name": "FormNavigationBar1798785866496"
+                },
+                {
+                    "temp_element_id": 0,
+                    "name": "FormNavigationBar1798785866496",
+                    "radious": 0,
+                    "typeofelement": 3,
+                    "img": "",
+                    "d_h": "106",
+                    "d_w": "375",
+                    "d_x": "0",
+                    "d_y": "50",
+                    "element_area": 481,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeNavigationBar",
+                    "locators": "xpath"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "https://cotester.testgrid.io/s/ele-imgs/129/503.png"
+        },
+        {
+            "testcase_element": "ele_sectionclearButton1798785918365",
+            "tg_text": "",
+            "sibling_selector": [],
+            "locator": [
+                {
+                    "locators": "Xpath",
+                    "locators_val": "(//XCUIElementTypeButton[@name='section.clear'])[1]",
+                    "locator_id": "3",
+                    "d_h": 21,
+                    "d_w": 40,
+                    "d_x": 303,
+                    "d_y": 166,
+                    "suggest_name": "sectionclearButton1798785918365"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "(//XCUIElementTypeButton[@label='Clear'])[1]",
+                    "d_x": "303",
+                    "d_h": "21",
+                    "suggest_name": "sectionclearButton1798785918365",
+                    "d_w": "40",
+                    "d_y": "166"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "//XCUIElementTypeApplication/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeCollectionView/XCUIElementTypeCell/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeButton",
+                    "d_x": "303",
+                    "d_h": "21",
+                    "suggest_name": "sectionclearButton1798785918365",
+                    "d_w": "40",
+                    "d_y": "166"
+                },
+                {
+                    "locators": "Xpath",
+                    "locator_type": 3,
+                    "locators_val": "(//XCUIElementTypeButton[@index='1'])[1]",
+                    "d_x": "303",
+                    "d_h": "21",
+                    "suggest_name": "sectionclearButton1798785918365",
+                    "d_w": "40",
+                    "d_y": "166"
+                }
+            ],
+            "iframe_and_shadow_root_data": [],
+            "element_type": "xpath",
+            "image_url": "https://cotester.testgrid.io/s/ele-imgs/129/504.png"
         }
     ]
 }

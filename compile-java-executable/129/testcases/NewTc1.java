@@ -25,11 +25,10 @@ public class NewTc1 {
 				tg.wait("ele_fieldfullNameTextField1798614649132", ComparisonType.IS_VISIBLE);
 				tg.click("ele_fieldfullNameTextField1798614649132", 1);
 				tg.wait("ele_fieldfullNameTextField1798614649132", ComparisonType.IS_VISIBLE);
-				tg.type("ele_fieldfullNameTextField1798614649132", "fullname", false);
 				tg.wait("ele_fieldlastNameTextField1798614681081", ComparisonType.IS_VISIBLE);
 				tg.click("ele_fieldlastNameTextField1798614681081", 1);
 				tg.wait("ele_fieldlastNameTextField1798614681081", ComparisonType.IS_VISIBLE);
-				tg.type("ele_fieldlastNameTextField1798614681081", "lastname", false);
+				tg.type("ele_fieldlastNameTextField1798614681081", "#TGITVAR.LastName", false);
 				tg.wait("ele_DoneButton1798723934505", ComparisonType.IS_VISIBLE);
 				tg.click("ele_DoneButton1798723934505", 1);
 				tg.wait("ele_sectionclearButton1798614774520", ComparisonType.IS_VISIBLE);
