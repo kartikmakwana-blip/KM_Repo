@@ -19,6 +19,7 @@ import org.testng.annotations.Test;
 public class Test2 {
 
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
+    	@XrayTest(key = "TES-3")
 	public void test2() {
 		tg.openDevice();
 				tg.wait("ele_FormNavigationBar1798785866496", ComparisonType.IS_VISIBLE);
