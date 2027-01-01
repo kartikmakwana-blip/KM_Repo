@@ -1,3 +1,3 @@
 @Listeners(TestListener.class)
-public class SuiteSec {
+public class SuiteRNP {
 }

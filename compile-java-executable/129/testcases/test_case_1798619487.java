@@ -16,18 +16,22 @@ import io.appium.java_client.ios.IOSDriver;
 import org.testng.annotations.Test;
 
 @Listeners(TestListener.class);
-public class rnp1 {
+public class test_case_1798619487 {
 
 	@Test(retryAnalyzer = RetryFailedTestCases.class)
-	public void rnp1() {
+	public void test_case_1798619487() {
 		tg.openDevice();
-				tg.swipe(Direction.DOWN);
-				tg.wait("ele_emailoneEditText1790058618220", ComparisonType.IS_VISIBLE);
-				tg.click("ele_emailoneEditText1790058618220", 1);
-				tg.wait("ele_EnterpasswordEditText1790058629487", ComparisonType.IS_VISIBLE);
-				tg.click("ele_EnterpasswordEditText1790058629487", 1);
-				tg.wait("ele_FrameLayout1790058685165", ComparisonType.IS_VISIBLE);
-				tg.click("ele_FrameLayout1790058685165", 1);
+				tg.wait("ele_fullnamefield1798607026152", ComparisonType.IS_VISIBLE, 30);
+				tg.click("ele_fullnamefield1798607026152", 1);
+				tg.type("ele_fullnamefield1798607026152", "DemoFull", false);
+				tg.wait(2);
+				tg.click("ele_firstnamefield1798607053547", 1);
+				tg.type("ele_firstnamefield1798607053547", "DemoFirst", false);
+				tg.wait("ele_donekeyboardbutton1798607063603", ComparisonType.IS_VISIBLE, 30);
+				tg.click("ele_donekeyboardbutton1798607063603", 1);
+				tg.wait("ele_clearbutton1798607591656", ComparisonType.IS_VISIBLE, 30);
+				tg.check.isVisible("ele_clearbutton1798607591656");
+				tg.click("ele_clearbutton1798607591656", 1);
 		tg.close();
 	}
 }
